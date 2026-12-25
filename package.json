@@ -1,0 +1,11 @@
+{
+  "name": "ratil",
+  "version": "1.0.0",
+  "private": true,
+  "description": "رتّل — تطبيق ويب عربي لحفظ القرآن الكريم ومراجعته بالتكرار المتباعد دون إنترنت",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/core.test.js",
+    "serve": "python -m http.server 8811 --bind 127.0.0.1"
+  }
+}
